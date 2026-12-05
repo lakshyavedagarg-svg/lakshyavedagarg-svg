@@ -3,14 +3,7 @@
   <desc id="desc">152 contributions in the last year. Teal heatmap squares assemble from dust and then scatter away.</desc>
   <rect width="888" height="186" rx="14" fill="#0d1117"/>
   <text x="22" y="25" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">152 contributions in the last year</text>
-  <g transform="translate(1081.0 103.0)">
-  <title>0 contributions on 2025-12-04</title>
-  <rect width="12" height="12" rx="2" fill="#16393d"/>
-  <animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite"
-    values="1081.0 103.0;22 112;22 112;-258.0 -19.0;1081.0 103.0"
-    keyTimes="0;0.203;0.740;0.955;1" calcMode="spline"
-    keySplines="0.16 0.84 0.25 1;0 0 1 1;0.55 0 0.84 0.16;0 0 1 1"/>
-</g><g transform="translate(1124.0 -34.0)">
+  <g transform="translate(1124.0 -34.0)">
   <title>0 contributions on 2025-12-05</title>
   <rect width="12" height="12" rx="2" fill="#16393d"/>
   <animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite"
@@ -2564,6 +2557,13 @@
   <animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite"
     values="1032.0 -15.0;854 128;854 128;-210.0 -37.0;1032.0 -15.0"
     keyTimes="0;0.638;0.740;0.955;1" calcMode="spline"
+    keySplines="0.16 0.84 0.25 1;0 0 1 1;0.55 0 0.84 0.16;0 0 1 1"/>
+</g><g transform="translate(936.0 157.0)">
+  <title>0 contributions on 2026-12-05</title>
+  <rect width="12" height="12" rx="2" fill="#16393d"/>
+  <animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite"
+    values="936.0 157.0;854 144;854 144;-172.0 197.0;936.0 157.0"
+    keyTimes="0;0.609;0.740;0.955;1" calcMode="spline"
     keySplines="0.16 0.84 0.25 1;0 0 1 1;0.55 0 0.84 0.16;0 0 1 1"/>
 </g>
 </svg>
