@@ -2558,5 +2558,12 @@
     values="1022.0 180.0;854 48;854 48;-190.0 87.0;1022.0 180.0"
     keyTimes="0;0.585;0.740;0.955;1" calcMode="spline"
     keySplines="0.16 0.84 0.25 1;0 0 1 1;0.55 0 0.84 0.16;0 0 1 1"/>
+</g><g transform="translate(1050.0 92.0)">
+  <title>0 contributions on 2026-12-21</title>
+  <rect width="12" height="12" rx="2" fill="#16393d"/>
+  <animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite"
+    values="1050.0 92.0;854 64;854 64;-210.0 29.0;1050.0 92.0"
+    keyTimes="0;0.633;0.740;0.955;1" calcMode="spline"
+    keySplines="0.16 0.84 0.25 1;0 0 1 1;0.55 0 0.84 0.16;0 0 1 1"/>
 </g>
 </svg>
